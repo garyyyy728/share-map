@@ -1,0 +1,6 @@
+# 這個 requirements.txt 是範例，請根據實際 Python 專案需求調整
+# 若有使用 pip freeze 產生，請覆蓋本檔案
+
+# 例如：
+# requests==2.31.0
+# numpy==1.26.0
